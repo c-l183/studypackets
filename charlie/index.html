@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<title>Charlie Li</title>
+<meta name="claude:search" content="Charlie Li's portfolio page on the StudyPackets website: a short introduction, three physics research projects, experience and links. Each project has one equation and one live figure with a slider: rockets drawing the letters C, A and L, a water drop hanging from a faucet, and a spinning straw that pumps water. Black, in the same style as the StudyPackets home page.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Charlie Li, physics and computer science at UC Berkeley: rocket control, a dripping faucet and a centrifugal pump.">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="charlie.css">
+<noscript><style>.plate, .note { display: none; }</style></noscript>
+</head>
+<body>
+
+<header class="short">
+  <nav aria-label="Main">
+    <a href="../index.html"><img src="../img/logo.png" width="401" height="98" alt="StudyPackets"></a>
+    <div><a href="#research">Research</a><a href="#experience">Experience</a></div>
+  </nav>
+  <div class="grid intro">
+    <h1 class="half">Charlie Li</h1>
+    <div class="half">
+      <p>I’m a first-year at UC Berkeley, planning to study physics and computer science. I’m interested in where computing meets the physical world: computational physics, non-linear dynamics, fluid dynamics and machine learning.</p>
+      <ul class="links">
+        <li><a href="Charlie-Li-CV.pdf">CV</a></li>
+        <li><a href="https://www.linkedin.com/in/charlie-li3">LinkedIn</a></li>
+        <li><a href="mailto:charlie.li@berkeley.edu">charlie.li@berkeley.edu</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- RESEARCH: every project has the same parts: a figure with a slider, a title, one equation, a result -->
+  <section id="research">
+    <h2>Research</h2>
+    <p class="note">Each figure solves a simplified version of the model as you drag its slider. The symbol in <span class="live-word">colour</span> is the one you’re changing.</p>
+
+    <article>
+      <div class="head">
+        <h3>Closed-loop trajectory control of variable-mass rockets</h3>
+        <p class="when">Physics 77 final project, October to December 2026</p>
+      </div>
+      <figure class="plate" id="rockets">
+        <div class="view"><svg role="img" aria-label="Three rockets drawing the letters C, A and L, with their planned paths dotted behind them"></svg></div>
+        <div class="dial">
+          <label for="rockets-dial">Loop frequency <i>ω</i></label><output class="set" for="rockets-dial"></output>
+          <input type="range" id="rockets-dial" min="0" max="1000" value="1000">
+          <span>Final miss <i>e</i></span><output class="get" for="rockets-dial"></output>
+        </div>
+      </figure>
+      <div class="body">
+        <p>I led a team of six simulating three rockets that fly the letters C, A and L, each 10,000 km tall, against the Sun’s gravity. Small errors in the thrust build up, and feedback cancels them.</p>
+        <div class="maths-block">
+          <img class="eq" src="eq-rockets.svg" width="185" height="24" alt="e double dot plus two omega e dot plus omega squared e is approximately epsilon g">
+          <p class="where">Here <i>e</i> is the distance from the planned path, <i>ϵ</i> the thrust error and <i>ω</i> the loop frequency.</p>
+        </div>
+        <p>Over 600 Monte Carlo flights, feedback cut the median miss from 4,900–28,000 km to under 500 m.</p>
+      </div>
+    </article>
+
+    <article>
+      <div class="head">
+        <h3>Non-linear dynamics of a dripping faucet</h3>
+        <p class="when">Independent research, March to May 2025</p>
+      </div>
+      <figure class="plate" id="faucet">
+        <div class="view"><svg role="img" aria-label="A water drop hanging from a faucet, with the outlines of smaller and larger drops behind it"></svg></div>
+        <div class="dial">
+          <label for="faucet-dial">Drop volume <i>V</i></label><output class="set" for="faucet-dial"></output>
+          <input type="range" id="faucet-dial" min="0" max="1000" value="900">
+          <span>Energy <i>E</i></span><output class="get" for="faucet-dial"></output>
+        </div>
+      </figure>
+      <div class="body">
+        <p>A hanging drop takes the shape with the least energy for its volume. I found that shape with the calculus of variations, then simulated the time between drops for different faucets.</p>
+        <div class="maths-block">
+          <img class="eq" src="eq-faucet.svg" width="192" height="50" alt="E equals gamma A minus rho g times the integral of z over the volume V">
+          <p class="where">Here <i>γ</i> is the surface tension, <i>A</i> the surface area and <i>z</i> the depth below the faucet.</p>
+        </div>
+        <p>I filmed real drops at 240 fps and wrote a Python script that times them and detects period doubling, a route to chaos. <a class="whole" href="https://www.youtube.com/watch?v=fk62gA-3mmo">Watch the video</a></p>
+      </div>
+    </article>
+
+    <article>
+      <div class="head">
+        <h3>Steady-state flow in a <span class="whole">rotating-tube</span> centrifugal pump</h3>
+        <p class="when">Independent research, April to July 2024</p>
+      </div>
+      <figure class="plate" id="pump">
+        <div class="view"><svg role="img" aria-label="A straw bent into a triangle, spinning with one corner in water and spraying from the other two"></svg></div>
+        <div class="dial">
+          <label for="pump-dial">Rotation speed <i>Ω</i></label><output class="set" for="pump-dial"></output>
+          <input type="range" id="pump-dial" min="0" max="1000" value="640">
+          <span>Flow speed <i>v</i></span><output class="get" for="pump-dial"></output>
+        </div>
+      </figure>
+      <div class="body">
+        <p>Spin a bent straw with one corner in water, and water climbs it and sprays out of the top. I modelled the flow by balancing centrifugal and gravitational pressure against the losses in the tube.</p>
+        <div class="maths-block">
+          <img class="eq" src="eq-pump.svg" width="322" height="27" alt="One half rho Omega squared R squared, minus rho g h, equals one half rho v squared times the sum of K and f L over D">
+          <p class="where">Here <i>v</i> is the flow speed, <i>K</i> the entrance and exit losses and <i>f</i> the Darcy–Weisbach friction factor.</p>
+        </div>
+        <p>On a stepper-driven rig I built, the measured flow closely matched the model across rotation speed, inclination and diameter. I’m preparing the paper for arXiv.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <dl>
+      <div class="grid"><dt class="half">New Zealand Physics Team</dt><dd class="half">Team member at the 2024 International Young Physicists’ Tournament in Budapest, where we won 3rd Place. Guest mentor in 2025, when the team earned an Honourable Mention in Lund.</dd></div>
+      <div class="grid"><dt class="half">StudyPackets</dt><dd class="half">Founder. A YouTube channel with 3,300+ subscribers and a picture book, <a href="../index.html#book">Camille the Curious Cat</a>.</dd></div>
+      <div class="grid"><dt class="half">Physics Olympiad and Mathex clubs</dt><dd class="half">Founded both at ACG Parnell College in Auckland, and taught more than 70 students each week.</dd></div>
+      <div class="grid"><dt class="half">Tools</dt><dd class="half">Python (NumPy, SciPy, pandas, Matplotlib, SymPy), MATLAB, COMSOL, Onshape, Tracker, LaTeX.</dd></div>
+    </dl>
+  </section>
+
+</main>
+
+<footer>
+  <p>© Charlie Li</p>
+</footer>
+
+<script src="charlie.js"></script>
+</body>
+</html>
