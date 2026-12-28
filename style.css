@@ -52,6 +52,8 @@ nav div a:hover { text-decoration: underline; text-decoration-color: currentColo
 .go { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* Videos */
+.title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; }
+.title a { padding-block: 8px; }
 #videos .grid { margin-top: 28px; }
 .video { text-decoration: none; }
 .video img { width: 100%; border-radius: 4px; }
