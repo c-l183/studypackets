@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<title>Page not found, StudyPackets</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/style.css">
+<script>
+  // Addresses from the old website, and where each one lives now
+  const old = { "/shop/p/camille-the-curious-cat": "/#book", "/shop": "/#book", "/contact": "/#me", "/services-content": "/#me", "/home": "/" };
+  const now = old[location.pathname.replace(/\/+$/, "").toLowerCase()];
+  if (now) location.replace(now);
+</script>
+<style>main { min-height: 100vh; display: grid; align-content: center; justify-items: start; gap: 16px; padding-inline: var(--edge); } main .button { margin-top: 12px; }</style>
+</head>
+<body>
+<main>
+  <h1>This page doesn’t exist</h1>
+  <p>It may have been on the old website. The videos and the book are on the home page.</p>
+  <a class="button" href="/">Go to the home page</a>
+</main>
+</body>
+</html>
