@@ -6,6 +6,8 @@
 <meta name="claude:search" content="The StudyPackets website: a one-page personal site with four YouTube lessons on physics and poetry, a free picture book about a curious calico cat that opens full screen to read, and a short section about who made it with contact links. Black, with hand-painted planets across the first screen.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Videos on physics and poetry, and a free picture book about where everything came from, by Charlie Li.">
+<link rel="canonical" href="https://studypackets.com/">
+<meta property="og:type" content="website">
 <meta property="og:title" content="StudyPackets">
 <meta property="og:description" content="Videos on physics and poetry, and a free picture book about where everything came from.">
 <meta property="og:image" content="https://studypackets.com/img/share.jpg">
@@ -25,7 +27,7 @@
   <div class="hello">
     <h1>Unlock the joy of learning</h1>
     <p>Videos on physics and poetry, and a free picture book about where everything came from.</p>
-    <div class="go"><a class="button" href="#videos">Watch the videos</a><a class="button plain" href="#book">Read the book</a></div>
+    <div class="go"><a class="button" href="#videos">Watch the videos</a><button type="button" data-open="1">Read the book</button></div>
   </div>
 </header>
 
@@ -33,7 +35,10 @@
 
   <!-- VIDEOS: to add one, copy a whole <a> ... </a> block and change the link, picture and words -->
   <section id="videos">
-    <h2>Videos</h2>
+    <div class="title">
+      <h2>Videos</h2>
+      <a href="https://www.youtube.com/@StudyPackets/videos">All videos on YouTube</a>
+    </div>
     <div class="grid videos">
       <a class="video" href="https://www.youtube.com/watch?v=vRlVVKZBu9o">
         <img src="img/projectile-motion.webp" width="1280" height="720" alt="">
@@ -64,8 +69,8 @@
       <button class="cover half" type="button" data-open="1" aria-label="Open the book"><img src="book/01.webp" width="1280" height="1024" alt="Front cover: Camille rides a rocket through a green night sky"></button>
       <div class="words half">
         <h2>Camille the Curious Cat</h2>
-        <p>Camille wants to know where everything came from, so he takes Mother Cat back to the Big Bang.</p>
-        <p>Written by Charlie Li, with paintings by <a href="https://www.phedralim.co.nz">Phedra Lim</a>.</p>
+        <p>Camille wants to know where everything came from, so he takes Mother Cat back to the Big Bang. A rhyming picture book for ages&nbsp;5&nbsp;to&nbsp;9.</p>
+        <p>Written by Charlie Li, with paintings by <a href="https://www.phedralim.co.nz">Phedra Lim</a>. First printed in 2024, it has sold over 300 copies and is in Auckland Libraries.</p>
         <div class="go"><button type="button" data-open="1">Read it free</button></div>
         <p class="copies">Or download the PDF: <a href="camille-the-curious-cat.pdf">single pages</a>, <a href="camille-the-curious-cat-open-book.pdf">open book</a></p>
       </div>
@@ -79,14 +84,13 @@
   <!-- ABOUT AND CONTACT -->
   <section id="me">
     <div class="grid">
-      <h2 class="half">Charlie Li</h2>
+      <h2 class="half">About</h2>
       <div class="words half">
-        <p>I’m a first-year at UC Berkeley planning to study physics and computer science. I started StudyPackets in 2024, while I was at high school in Auckland, New Zealand.</p>
+        <p>I’m Charlie Li, a first-year at UC Berkeley planning to study physics and computer science. I started StudyPackets in 2024, while I was at high school in Auckland, New Zealand.</p>
         <ul>
           <li><a href="mailto:charlie.tongxin.li@studypackets.com">charlie.tongxin.li@studypackets.com</a></li>
-          <li><a href="charlie/index.html">My physics work</a></li>
+          <li><a href="https://licharlie.com/">licharlie.com</a></li>
           <li><a href="https://www.linkedin.com/in/charlie-li3">LinkedIn</a></li>
-          <li><a href="https://www.youtube.com/@StudyPackets">YouTube</a></li>
         </ul>
       </div>
     </div>
