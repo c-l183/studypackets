@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>StudyPackets</title>
-<meta name="claude:search" content="The StudyPackets website: a one-page personal site with four YouTube lessons on physics and poetry, a free picture book about a curious calico cat that opens full screen to read, and a short section about who made it with contact links. Black, with hand-painted planets across the first screen.">
+<meta name="claude:search" content="The StudyPackets website: a clean, white, one-page site with four videos on physics and poetry, each with a crisp cartoon drawing, and a free picture book about a curious calico cat that visitors can page through and read in full.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Videos on physics and poetry, and a free picture book about where everything came from, by Charlie Li.">
 <link rel="canonical" href="https://studypackets.com/">
@@ -13,99 +13,147 @@
 <meta property="og:image" content="https://studypackets.com/img/share.jpg">
 <meta property="og:url" content="https://studypackets.com/">
 <link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- FIRST SCREEN -->
-<header id="top">
-  <nav aria-label="Main">
-    <a href="#top"><img src="img/logo.png" width="401" height="98" alt="StudyPackets"></a>
-    <div><a href="#videos">Videos</a><a href="#book">Book</a><a href="#me">About</a></div>
-  </nav>
-  <img class="sky" src="img/planets.webp" width="1920" height="1536" alt="Jupiter, Saturn, Uranus and Neptune, painted by Phedra Lim">
-  <div class="hello">
-    <h1>Unlock the joy of learning</h1>
-    <p>Videos on physics and poetry, and a free picture book about where everything came from.</p>
-    <div class="go"><a class="button" href="#videos">Watch the videos</a><button type="button" data-open="1">Read the book</button></div>
-  </div>
+<header class="top" id="top">
+  <a class="logo" href="#top"><img src="img/logo.svg" width="390" height="82" alt="StudyPackets"></a>
+  <nav aria-label="Main"><a href="#videos">Videos</a><a href="#book">Book</a><a href="#me">About</a></nav>
 </header>
 
 <main>
 
-  <!-- VIDEOS: to add one, copy a whole <a> ... </a> block and change the link, picture and words -->
-  <section id="videos">
-    <div class="title">
-      <h2>Videos</h2>
-      <a href="https://www.youtube.com/@StudyPackets/videos">All videos on YouTube</a>
+  <!-- FIRST SCREEN: the headline and one video -->
+  <section class="split hero">
+    <div>
+      <p class="lead">Physics, poetry and one curious cat</p>
+      <h1>From falling&nbsp;apples to&nbsp;the&nbsp;birth of&nbsp;the&nbsp;cosmos</h1>
+      <p class="sub">Videos on physics and poetry, and a free picture book about where everything came from.</p>
     </div>
-    <div class="grid videos">
-      <a class="video" href="https://www.youtube.com/watch?v=vRlVVKZBu9o">
-        <img src="img/projectile-motion.webp" width="1280" height="720" alt="">
-        <h3>Learn all of projectile motion in 42 minutes</h3>
-        <p>A Level Further Mechanics, 42 minutes</p>
-      </a>
-      <a class="video" href="https://www.youtube.com/watch?v=YI7W_ilr6pA">
-        <img src="img/ruler-cannon.webp" width="1280" height="720" alt="">
-        <h3>The secret physics of the ruler cannon</h3>
-        <p>IYPT 2025, Problem 7, 20 minutes</p>
-      </a>
-      <a class="video" href="https://www.youtube.com/watch?v=fk62gA-3mmo">
-        <img src="img/dripping-faucet.webp" width="1280" height="720" alt="">
-        <h3>Why dripping faucets defy intuition</h3>
-        <p>IYPT 2025, Problem 6, 19 minutes</p>
-      </a>
-      <a class="video" href="https://www.youtube.com/watch?v=Ej2VtXQ7O-8">
-        <img src="img/this-one-sign.webp" width="1280" height="720" alt="">
-        <h3>This sign isn’t as simple as it seems</h3>
-        <p>Poem analysis, 14 minutes</p>
-      </a>
-    </div>
+    <a class="feature" href="https://www.youtube.com/watch?v=YI7W_ilr6pA">
+      <div class="pic">
+          <svg class="drawing" viewBox="0 0 320 180" aria-hidden="true">
+            <g transform="translate(26 132) rotate(-46) scale(1 -1)"><rect class="yellow" width="138" height="21" rx="1.5"/><path class="thin" d="M12.3 0V6.5M18.6 0V6.5M24.9 0V6.5M31.2 0V6.5M37.5 0V11M43.8 0V6.5M50.1 0V6.5M56.4 0V6.5M62.7 0V6.5M69 0V11M75.3 0V6.5M81.6 0V6.5M87.9 0V6.5M94.2 0V6.5M100.5 0V11M106.8 0V6.5M113.1 0V6.5M119.4 0V6.5M125.7 0V6.5M132 0V11"/></g>
+            <g transform="translate(26 132) rotate(-8)"><rect class="yellow" width="138" height="21" rx="1.5"/><path class="thin" d="M12.3 0V6.5M18.6 0V6.5M24.9 0V6.5M31.2 0V6.5M37.5 0V11M43.8 0V6.5M50.1 0V6.5M56.4 0V6.5M62.7 0V6.5M69 0V11M75.3 0V6.5M81.6 0V6.5M87.9 0V6.5M94.2 0V6.5M100.5 0V11M106.8 0V6.5M113.1 0V6.5M119.4 0V6.5M125.7 0V6.5M132 0V11"/></g>
+            <circle cx="26" cy="132" r="6"/>
+            <circle class="ghost" cx="132" cy="75.7" r="13.5"/><circle class="ghost" cx="168" cy="59.8" r="13.5"/><circle class="ghost" cx="204" cy="56.3" r="13.5"/><circle class="ghost" cx="240" cy="65.3" r="13.5"/>
+            <circle class="red" cx="280" cy="90" r="13.5"/>
+          </svg>
+      </div>
+      <div class="bar"><b>Watch a video</b> <span>The secret physics of the ruler cannon, 20&nbsp;min</span></div>
+    </a>
   </section>
 
-  <!-- BOOK -->
+  <!-- MORE VIDEOS: to add one, copy a whole <li> ... </li> block and change the link, the picture and the words.
+       In place of a drawing you can put a picture: <img src="img/my-video.webp" alt=""> -->
+  <section id="videos" aria-label="More videos">
+    <ul class="rows">
+      <li><a href="https://www.youtube.com/watch?v=vRlVVKZBu9o">
+        <div class="pic">
+          <svg class="drawing" viewBox="0 0 320 180" aria-hidden="true">
+            <path d="M22 159.5H298"/><path class="thin" d="M34 160l-7 9M48 160l-7 9M62 160l-7 9M76 160l-7 9M90 160l-7 9M104 160l-7 9M118 160l-7 9M132 160l-7 9M146 160l-7 9M160 160l-7 9M174 160l-7 9M188 160l-7 9M202 160l-7 9M216 160l-7 9M230 160l-7 9M244 160l-7 9M258 160l-7 9M272 160l-7 9M286 160l-7 9"/>
+            <path class="dots" d="M56 146Q160 -66 264 146"/>
+            <circle cx="82" cy="99.6" r="10.5"/><circle cx="108" cy="66.5" r="10.5"/><circle cx="134" cy="46.6" r="10.5"/><circle cx="160" cy="40" r="10.5"/><circle cx="186" cy="46.6" r="10.5"/><circle cx="212" cy="66.5" r="10.5"/><circle cx="238" cy="99.6" r="10.5"/>
+            <path class="thin" d="M90 146A34 34 0 0 0 71 115.5M56 146H104M94 127H102"/><ellipse class="thin" cx="98" cy="127" rx="4" ry="6.5"/>
+            <circle class="red" cx="56" cy="146" r="13"/>
+          </svg>
+        </div>
+        <div><h2>Learn all of projectile motion in 42 minutes</h2><p>Physics, 42&nbsp;min</p></div>
+      </a></li>
+      <li><a href="https://www.youtube.com/watch?v=fk62gA-3mmo">
+        <div class="pic">
+          <svg class="drawing" viewBox="40 0 320 180" aria-hidden="true">
+            <path class="drop" d="M126 138c7 9.5 10.5 14 10.5 19a10.5 10.5 0 0 1-21 0c0-5 3.5-9.5 10.5-19Z"/>
+            <path class="pipe" d="M186 76H154a28 28 0 0 0-28 28V120"/><path class="pipe inside" d="M186 76H154a28 28 0 0 0-28 28V120"/><path class="pipe shade" d="M186 85H156a19 19 0 0 0-19 19V120"/>
+            <rect x="216" y="63" width="76" height="26"/><rect class="shade" x="217.3" y="79" width="70" height="8.7"/><rect x="286" y="46" width="13" height="60" rx="3"/>
+            <rect x="183" y="50" width="36" height="54" rx="6"/><path class="shade" d="M208 51.3H213a4.7 4.7 0 0 1 4.7 4.7V98a4.7 4.7 0 0 1-4.7 4.7H208Z"/><rect x="195" y="34" width="12" height="16"/>
+            <rect x="163" y="23" width="76" height="12" rx="6"/><rect class="red" x="190" y="18" width="22" height="21" rx="4"/><rect x="106" y="118" width="40" height="11" rx="2.5"/>
+          </svg>
+        </div>
+        <div><h2>Why dripping faucets defy intuition</h2><p>Physics, 19&nbsp;min</p></div>
+      </a></li>
+      <li><a href="https://www.youtube.com/watch?v=Ej2VtXQ7O-8">
+        <div class="pic">
+          <svg class="drawing" viewBox="0 0 320 180" aria-hidden="true">
+            <g><path class="string" d="M160 22L104 58M160 22L216 58"/><rect class="yellow" x="76" y="58" width="168" height="98" rx="3"/><rect class="thin" x="83.5" y="65.5" width="153" height="83" rx="1"/>
+              <text x="160" y="100">YOU ARE LATE</text><path class="arrow" d="M196 126H126M137 116L126 126L137 136"/></g>
+            <circle class="nail" cx="160" cy="22" r="5.5"/>
+          </svg>
+        </div>
+        <div><h2>This sign isn’t as simple as it seems</h2><p>Poetry, 14&nbsp;min</p></div>
+      </a></li>
+    </ul>
+    <p class="all"><a href="https://www.youtube.com/@StudyPackets/videos">All videos on YouTube</a></p>
+  </section>
+
+  <!-- BOOK: an open book. You turn its pages by dragging, swiping or clicking them, or with the arrows.
+       The pictures are the book's own pages, whole and unchanged: left, right, left, right. -->
   <section id="book">
-    <div class="grid">
-      <button class="cover half" type="button" data-open="1" aria-label="Open the book"><img src="book/01.webp" width="1280" height="1024" alt="Front cover: Camille rides a rocket through a green night sky"></button>
-      <div class="words half">
+    <div class="shelf">
+      <div class="head">
+        <p class="lead">A rhyming story for ages 5 to 9</p>
         <h2>Camille the Curious Cat</h2>
-        <p>Camille wants to know where everything came from, so he takes Mother Cat back to the Big Bang. A rhyming picture book for ages&nbsp;5&nbsp;to&nbsp;9.</p>
-        <p>Written by Charlie Li, with paintings by <a href="https://www.phedralim.co.nz">Phedra Lim</a>. First printed in 2024, it has sold over 300 copies and is in Auckland Libraries.</p>
-        <div class="go"><button type="button" data-open="1">Read it free</button></div>
-        <p class="copies">Or download the PDF: <a href="camille-the-curious-cat.pdf">single pages</a>, <a href="camille-the-curious-cat-open-book.pdf">open book</a></p>
       </div>
-      <button class="peek" type="button" data-open="4" aria-label="Open the book at page 4"><img src="book/04.webp" width="1280" height="1024" loading="lazy" alt=""></button>
-      <button class="peek" type="button" data-open="11" aria-label="Open the book at page 11"><img src="book/11.webp" width="1280" height="1024" loading="lazy" alt=""></button>
-      <button class="peek" type="button" data-open="20" aria-label="Open the book at page 20"><img src="book/20.webp" width="1280" height="1024" loading="lazy" alt=""></button>
-      <button class="peek" type="button" data-open="23" aria-label="Open the book at page 23"><img src="book/23.webp" width="1280" height="1024" loading="lazy" alt=""></button>
+      <div class="table">
+        <div class="open">
+          <img src="book/04.webp" width="1280" height="1024" loading="lazy" alt="Camille the calico cat, who lived among the trees,">
+          <img src="book/05.webp" width="1280" height="1024" loading="lazy" alt="was a clever and curious cat who wandered the busy streets.">
+          <img src="book/06.webp" width="1280" height="1024" loading="lazy" alt="The shops, the roads, and tall lofty buildings,">
+          <img src="book/07.webp" width="1280" height="1024" loading="lazy" alt="the trees, the mountains, and freshwater streams,">
+          <img src="book/08.webp" width="1280" height="1024" loading="lazy" alt="the trains, the boats, and gargantuan machines,">
+          <img src="book/09.webp" width="1280" height="1024" loading="lazy" alt="were all interesting to Camille, but nothing he hadn’t already seen.">
+        </div>
+      </div>
+      <div class="turner">
+        <output aria-live="polite">Page 1 of 6</output>
+        <button type="button" class="arrow" data-turn="-1" aria-label="Turn back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5L8 12L15 19"/></svg></button>
+        <button type="button" class="arrow" data-turn="1" aria-label="Turn the page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5L16 12L9 19"/></svg></button>
+        <button type="button" class="button" data-open="1">Read the whole book, free</button>
+      </div>
+    </div>
+    <div class="split about-book">
+      <p>Written by Charlie Li and painted by <a href="https://www.phedralim.co.nz">Phedra&nbsp;Lim</a>. First printed in 2024, it has sold over 300 copies and is in Auckland Libraries.</p>
+      <ul class="links">
+        <li><a href="camille-the-curious-cat.pdf">PDF to print, single pages</a></li>
+        <li><a href="camille-the-curious-cat-open-book.pdf">PDF to print, open book</a></li>
+        <li><details><summary>These six pages as text</summary>
+          <p>Camille the calico cat,<br>Who lived among the trees,<br>Was a clever and curious cat<br>Who wandered the busy streets.</p>
+          <p>The shops,<br>The roads,<br>And tall lofty buildings,<br>The trees,<br>The mountains,<br>And freshwater streams,</p>
+          <p>The trains,<br>The boats,<br>And gargantuan machines,<br>Were all interesting to Camille,<br>But nothing he hadn’t already seen.</p>
+        </details></li>
+      </ul>
     </div>
   </section>
 
   <!-- ABOUT AND CONTACT -->
-  <section id="me">
-    <div class="grid">
-      <h2 class="half">About</h2>
-      <div class="words half">
-        <p>I’m Charlie Li, a first-year at UC Berkeley planning to study physics and computer science. I started StudyPackets in 2024, while I was at high school in Auckland, New Zealand.</p>
-        <ul>
-          <li><a href="mailto:charlie.tongxin.li@studypackets.com">charlie.tongxin.li@studypackets.com</a></li>
-          <li><a href="https://licharlie.com/">licharlie.com</a></li>
-          <li><a href="https://www.linkedin.com/in/charlie-li3">LinkedIn</a></li>
-        </ul>
+  <section class="split" id="me">
+    <div class="head">
+      <p class="lead">Who makes this</p>
+      <h2>Charlie Li</h2>
+    </div>
+    <div class="text">
+      <p>I’m a first-year at UC Berkeley planning to study physics and computer science. I started StudyPackets in 2024, while I was at high school in Auckland, New Zealand.</p>
+      <div class="doors">
+        <a class="button" href="https://www.linkedin.com/in/charlie-li3">LinkedIn</a>
+        <a class="button" href="https://licharlie.com/">licharlie.com</a>
       </div>
+      <p class="email"><a href="mailto:charlie.tongxin.li@studypackets.com">charlie.tongxin.li@studypackets.com</a> <button type="button">Copy</button></p>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <p>Words © Charlie Li. Paintings © Phedra Lim.</p>
+  <p>Words © Charlie Li</p>
+  <p>Paintings © Phedra Lim</p>
 </footer>
 
 <!-- THE READER: opens over the page -->
 <dialog id="reader" aria-label="Camille the Curious Cat">
-  <div class="bar"><p>Camille the Curious Cat</p><button class="plain" id="close" type="button">Close</button></div>
-  <div class="pages" tabindex="-1">
+  <div class="reader-bar"><p>Camille the Curious Cat</p><button id="close" type="button">Close</button></div>
+  <div class="stage-book"><div class="pages" tabindex="-1">
       <figure><img src="book/01.webp" data-page="1" width="1280" height="1024" loading="lazy" alt="Front cover: Camille the calico cat rides a rocket through a green night sky. Camille the Curious Cat, a cosmological adventure, written by Charlie Li with paintings by Phedra Lim."></figure>
       <figure><img src="book/02.webp" data-page="2" width="1280" height="1024" loading="lazy" alt="Credits page."><img src="book/03.webp" data-page="3" width="1280" height="1024" loading="lazy" alt="Title page: Camille looks straight at you with both paws up."></figure>
       <figure><img src="book/04.webp" data-page="4" width="1280" height="1024" loading="lazy" alt="Camille the calico cat, Who lived among the trees,"><img src="book/05.webp" data-page="5" width="1280" height="1024" loading="lazy" alt="Was a clever and curious cat Who wandered the busy streets."></figure>
@@ -123,11 +171,11 @@
       <figure><img src="book/28.webp" data-page="28" width="1280" height="1024" loading="lazy" alt="First sketches of Camille and Mother Cat."><img src="book/29.webp" data-page="29" width="1280" height="1024" loading="lazy" alt="Six pencil sketches of the cats’ faces."></figure>
       <figure><img src="book/30.webp" data-page="30" width="1280" height="1024" loading="lazy" alt="A note from Charlie and Phedra When we made this book, we were two high schoolers who loved cats, so our curious little scientist had to be one. Through his story, we wanted to inspire the next generation of thinkers, to plant a seed of curiosity, and to preserve the art of books. The artwork was all hand-drawn by Phedra, and the words were all written by Charlie."><img src="book/31.webp" data-page="31" width="1280" height="1024" loading="lazy" alt="First published in print by StudyPackets, 2024."></figure>
       <figure><img src="book/32.webp" data-page="32" width="1280" height="1024" loading="lazy" alt="Camille was a cat, a very curious cat, who wanted to know where everything came from - the sky, sea, and mountainous terrain. So he set out with Mother Cat on a grand journey to the beginning of time on the almighty time machine. What made Camille so eager to become a scientist when he grows up? A rhyming story that inspires us to stay inquisitive in life. studypackets.com phedralim.co.nz"></figure>
-  </div>
-  <div class="bar turn">
-    <button class="plain" id="back" type="button">Back</button>
+  </div></div>
+  <div class="reader-bar turn">
+    <button id="back" type="button">Back</button>
     <output id="place" aria-live="polite">Front cover</output>
-    <button class="plain" id="next" type="button">Next</button>
+    <button id="next" type="button">Next</button>
   </div>
 </dialog>
 

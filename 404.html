@@ -13,13 +13,24 @@
   const now = old[location.pathname.replace(/\/+$/, "").toLowerCase()];
   if (now) location.replace(now);
 </script>
-<style>main { min-height: 100vh; display: grid; align-content: center; justify-items: start; gap: 16px; padding-inline: var(--edge); } main .button { margin-top: 12px; }</style>
 </head>
 <body>
+<header class="top"><a class="logo" href="/"><img src="/img/logo.svg" width="390" height="82" alt="StudyPackets"></a></header>
 <main>
-  <h1>This page doesn’t exist</h1>
-  <p>It may have been on the old website. The videos and the book are on the home page.</p>
-  <a class="button" href="/">Go to the home page</a>
+  <section class="split hero">
+    <div>
+      <p class="lead">Page not found</p>
+      <h1>There’s nothing at this address</h1>
+      <p><a class="button" href="/">Go to the home page</a></p>
+    </div>
+    <div class="feature"><div class="pic">
+          <svg class="drawing" viewBox="0 0 320 180" aria-hidden="true">
+            <g><path class="string" d="M160 22L104 58M160 22L216 58"/><rect class="yellow" x="76" y="58" width="168" height="98" rx="3"/><rect class="thin" x="83.5" y="65.5" width="153" height="83" rx="1"/>
+              <text x="160" y="100">THIS WAY</text><path class="arrow" d="M196 126H126M137 116L126 126L137 136"/></g>
+            <circle class="nail" cx="160" cy="22" r="5.5"/>
+          </svg>
+    </div></div>
+  </section>
 </main>
 </body>
 </html>
